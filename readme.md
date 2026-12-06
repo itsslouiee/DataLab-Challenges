@@ -7,20 +7,21 @@ This 24-hour datathon featured **5 distinct challenges**. Since our team consist
 
 ## ❄️ Challenge 1: Superconductor Critical Temperature Prediction
 **Task:** Supervised Regression (Predicting continuous values)
+
 **Evaluation Metric:** Root Mean Squared Error (RMSE)
 
 ### Overview
 The goal was to predict a material's critical temperature (Tc) ranging from 0 to 185 Kelvin using 81 atomic features. 
 
-*   **Baseline & Tuning:** Performed EDA, established the 5-Fold Cross-Validation pipeline, and tuned the Random Forest baseline. Applied physical constraints (clipping predictions to [0, 185]) to secure an initial public leaderboard RMSE of **9.194**.
-*   **Team Collaboration:** We worked together to mix multiple models (ensembling) to lower the final score to **8.46785** (Private Score).
+*   **My Contribution (Baseline):** Performed EDA (discovering 4,424 duplicate rows), established a robust 5-Fold Cross-Validation pipeline, and tuned the Random Forest baseline. Applied physical constraints (clipping predictions to [0, 185]) to secure an initial public leaderboard RMSE of **9.194**.
+*   **Team Improvement (Ensembling):** To push the score further, my teammate built a VotingRegressor ensemble combining Random Forest, ExtraTrees, HistGradientBoosting, and XGBoost. Mixing these different models canceled out their individual errors and lowered the final Private Score to **8.46785**.
 
 **Final Kaggle Submission:**
 
 ![Kaggle Leaderboard](challenge_01_superconductor_kaggle.png)
 
 
-## 💬 Challenge 3: Project PROTEUS (Conversational Debugging)
+## 💬 Challenge 3: PROTEUS (Conversational Debugging)
 
 ### Overview
 Unlike the other challenges, this was a purely conversational AI challenge. I acted as a lead researcher debugging a failed bioinformatics ML project by interviewing an AI bot named "Yani." With a strict 30-message budget, I had to diagnose the flaws in his protein-family classification model and explain the ML concepts in my own words to earn flags.
