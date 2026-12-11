@@ -5,6 +5,8 @@ This 24-hour datathon featured **5 distinct challenges**. Since our team consist
 
 ![What is DataLab](datalab.png)
 
+*You can check my official certificate of participation [here](datalab_cert.pdf).*
+
 ## ❄️ Challenge 1: Superconductor Critical Temperature Prediction
 **Task:** Supervised Regression (Predicting continuous values)
 
